@@ -1,2 +1,1 @@
-alert("Hello");
-alert("thank you");
+alert("Hello")
