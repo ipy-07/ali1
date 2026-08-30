@@ -1,9 +1,10 @@
-h1{
-color: black;
+body {
+    background-color: #f0f0f0;
+    font-family: Arial, sans-serif;
+    text-align: center;
+    padding-top: 50px;
 }
-p{
-    color: blue;
-}
-body{
-    background-color: darkgrey;
+
+h1 {
+    color: #2c3e50;
 }
